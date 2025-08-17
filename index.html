@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canadian Creator Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header and navigation -->
+  <header>
+    <nav>
+      <div class="logo">Canadian Creator Hub</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#petition">Petition</a></li>
+        <li><a href="#brands">Brands</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+      </ul>
+    </nav>
+    <!-- Hero section with background image -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Empowering Canadian Creators</h1>
+        <p>Join the movement to unlock monetization for creators across Canada.</p>
+        <button class="cta" onclick="scrollToSection('petition')">Sign the Petition</button>
+      </div>
+    </section>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- Features explaining the platform benefits -->
+    <section class="features">
+      <div class="container">
+        <h2>Why Join?</h2>
+        <div class="features-grid">
+          <div class="feature">
+            <h3>Monetization Opportunities</h3>
+            <p>Connect with brands and earn from your creativity.</p>
+          </div>
+          <div class="feature">
+            <h3>Community Support</h3>
+            <p>Join a supportive community advocating for creators' rights.</p>
+          </div>
+          <div class="feature">
+            <h3>Advocacy Impact</h3>
+            <p>Add your voice to push platforms for fair monetization policies.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Petition form section -->
+    <section class="petition" id="petition">
+      <div class="container">
+        <h2>Sign the Petition</h2>
+        <p>Help us campaign for creator funds in Canada by adding your signature.</p>
+        <form id="petition-form">
+          <input type="text" id="petition-name" placeholder="Name" required>
+          <input type="email" id="petition-email" placeholder="Email" required>
+          <textarea id="petition-message" placeholder="Message (optional)"></textarea>
+          <button type="submit">Sign Petition</button>
+        </form>
+        <p class="form-response" id="petition-response"></p>
+      </div>
+    </section>
+
+    <!-- Brands pitch form section -->
+    <section class="brands" id="brands">
+      <div class="container">
+        <h2>Brand Collaborations</h2>
+        <p>Are you a brand looking to collaborate with Canadian creators? Pitch your project here.</p>
+        <form id="brand-form">
+          <input type="text" id="brand-name" placeholder="Brand Name" required>
+          <input type="email" id="brand-email" placeholder="Contact Email" required>
+          <textarea id="brand-message" placeholder="Message" required></textarea>
+          <button type="submit">Send Pitch</button>
+        </form>
+        <p class="form-response" id="brand-response"></p>
+      </div>
+    </section>
+
+    <!-- Newsletter sign up section -->
+    <section class="newsletter" id="newsletter">
+      <div class="container">
+        <h2>Join Our Newsletter</h2>
+        <p>Stay informed about new opportunities and progress in our campaign.</p>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Your Email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="form-response" id="newsletter-response"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Canadian Creator Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
